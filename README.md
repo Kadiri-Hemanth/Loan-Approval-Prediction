@@ -1,5 +1,9 @@
 # Loan Approval Prediction using Machine Learning
 
+## Live Demo
+
+[Click here to try the Loan Approval Prediction Website](https://loan-approval-prediction-hemanth.streamlit.app/)
+
 ## Project Overview
 This project predicts whether a loan application is likely to be approved or rejected using Logistic Regression.
 
