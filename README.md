@@ -1,7 +1,7 @@
 # Loan Approval Prediction using Machine Learning
 
 ## Project Overview
-This project predicts whether a loan application will be approved or rejected using Logistic Regression.
+This project predicts whether a loan application is likely to be approved or rejected using Logistic Regression.
 
 ## Technologies Used
 - Python
@@ -12,26 +12,32 @@ This project predicts whether a loan application will be approved or rejected us
 - Streamlit
 - Joblib
 
-## Features
-- Accepts applicant details through a Streamlit web application.
-- Preprocesses applicant information.
-- Uses a trained Logistic Regression model.
-- Displays the loan approval prediction.
+## Project Features
+- Applicant details input through a Streamlit web application.
+- Data preprocessing and feature encoding.
+- Logistic Regression model training.
+- Loan approval prediction.
+- User-friendly interface.
 
 ## Machine Learning Workflow
 1. Data Collection
-2. Data Preprocessing
+2. Data Cleaning and Preprocessing
 3. Feature Encoding
-4. Model Training
-5. Model Evaluation
-6. Prediction
+4. Train-Test Split
+5. Model Training using Logistic Regression
+6. Model Evaluation
+7. Prediction
 
 ## Project Files
-- `Loan-Approval-Prediction.csv` – Dataset used for training and testing the model.
-- `app.py` – Streamlit application.
-- `loan_model.pkl` – Trained Logistic Regression model.
-- `preprocessor.pkl` – Data preprocessing object.
-- `requirements.txt` – Required Python libraries.
+
+| File | Description |
+|---|---|
+| `Loan-Approval-Prediction.csv` | Dataset used for training and testing |
+| `loan_prediction.py` | Machine Learning training program |
+| `app.py` | Streamlit web application |
+| `loan_model.pkl` | Trained Logistic Regression model |
+| `preprocessor.pkl` | Saved preprocessing object |
+| `requirements.txt` | Required Python libraries |
 
 ## How to Run
 
@@ -46,3 +52,9 @@ Run the application:
 ```bash
 streamlit run app.py
 ```
+
+## Machine Learning Algorithm
+Logistic Regression
+
+## Author
+CSE (Data Science) Student
