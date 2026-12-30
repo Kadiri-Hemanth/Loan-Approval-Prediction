@@ -4,6 +4,10 @@
 
 [Click here to try the Loan Approval Prediction Website](https://loan-approval-prediction-hemanth.streamlit.app/)
 
+## Application Screenshot
+
+![Loan Prediction App](loan-prediction-demo.png)
+
 ## Project Overview
 This project predicts whether a loan application is likely to be approved or rejected using Logistic Regression.
 
